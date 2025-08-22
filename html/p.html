@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fullscreen Photo (Direct from File)</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #000; /* avoids white bars on load */
+      overflow: hidden; /* no scrollbars */
+    }
+    /* The image itself fills the entire viewport */
+    .fullscreen-photo {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;        /* fill screen while keeping aspect */
+      object-position: center;  /* keep centered */
+      -webkit-user-drag: none;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    HOW TO USE
+    1) Put this HTML file and your downloaded photo in the SAME folder.
+    2) Rename your photo to exactly: photo.jpg  (or edit the src below to match your file name)
+    3) Double‑click this HTML file to open it in a browser. The photo will cover the whole screen.
+  -->
+
+  <!-- Change src to your actual filename if different -->
+  <img class="fullscreen-photo" src="photo.png" alt="Fullscreen Photo" />
+
+</body>
+</html>
